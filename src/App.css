@@ -1,0 +1,338 @@
+.page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #fef7ef 0%, #f7f5f2 55%, #f0efe9 100%);
+  position: relative;
+  overflow: hidden;
+  padding: 48px 24px 72px;
+}
+
+.grid-lines {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to right, rgba(15, 23, 42, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+  background-size: 80px 80px;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.ambient-sphere {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(0px);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.ambient-sphere.one {
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle at 30% 30%, #ffefdb 0%, rgba(255, 239, 219, 0.2) 60%);
+  top: -120px;
+  left: -120px;
+}
+
+.ambient-sphere.two {
+  width: 360px;
+  height: 360px;
+  background: radial-gradient(circle at 60% 40%, #e4f2ff 0%, rgba(228, 242, 255, 0.2) 65%);
+  bottom: -120px;
+  right: -80px;
+}
+
+.auth-shell {
+  position: relative;
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  z-index: 1;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-badge {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.15);
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #0f172a;
+}
+
+.brand-subtitle {
+  font-size: 0.85rem;
+  color: rgba(15, 23, 42, 0.5);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: "Clash Display", "Inter", sans-serif;
+  font-size: clamp(2.4rem, 3vw, 3.5rem);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.hero p {
+  max-width: 420px;
+  margin: 0;
+  color: rgba(15, 23, 42, 0.72);
+}
+
+.hero-microcopy {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  padding: 14px 16px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  color: rgba(15, 23, 42, 0.7);
+  font-size: 0.95rem;
+  max-width: 420px;
+}
+
+.accent {
+  color: #f97316;
+}
+
+.hero-card {
+  background: linear-gradient(135deg, #0f172a 0%, #1f2937 100%);
+  color: #f8fafc;
+  padding: 22px 26px;
+  border-radius: 22px;
+  display: grid;
+  gap: 18px;
+  box-shadow: 0 30px 70px rgba(15, 23, 42, 0.2);
+}
+
+.hero-card__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.78);
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.panel-header h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  font-family: "Clash Display", "Inter", sans-serif;
+}
+
+.panel-header p {
+  margin: 6px 0 0;
+  color: rgba(15, 23, 42, 0.6);
+}
+
+.mode-toggle {
+  background: #f1eee8;
+  padding: 6px;
+  border-radius: 999px;
+  display: flex;
+  gap: 4px;
+}
+
+.mode-toggle button {
+  border: none;
+  background: transparent;
+  padding: 8px 16px;
+  border-radius: 999px;
+  color: rgba(15, 23, 42, 0.6);
+  cursor: pointer;
+}
+
+.mode-toggle button.active {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.role-toggle {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.role-toggle button {
+  border: 1px solid rgba(15, 23, 42, 0.15);
+  background: transparent;
+  padding: 12px 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.role-toggle button.active {
+  background: #f97316;
+  color: #fff;
+  border-color: transparent;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+label {
+  font-size: 0.9rem;
+  color: rgba(15, 23, 42, 0.72);
+  display: grid;
+  gap: 8px;
+}
+
+input,
+select {
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  border-radius: 14px;
+  padding: 12px 14px;
+  background: #fff;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid rgba(249, 115, 22, 0.35);
+  border-color: rgba(249, 115, 22, 0.6);
+}
+
+.state-field {
+  display: grid;
+  gap: 8px;
+}
+
+.state-select {
+  position: relative;
+}
+
+.state-select input {
+  width: 100%;
+}
+
+.state-options {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  max-height: 220px;
+  overflow: auto;
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.15);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+  opacity: 0;
+  transform: translateY(-6px);
+  pointer-events: none;
+  transition: 0.2s ease;
+  z-index: 10;
+}
+
+.state-select.open .state-options {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.state-options button {
+  border: none;
+  width: 100%;
+  background: transparent;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.state-options button:hover {
+  background: rgba(249, 115, 22, 0.08);
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkbox input {
+  width: 18px;
+  height: 18px;
+}
+
+.primary {
+  border: none;
+  background: #0f172a;
+  color: #fff;
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.form-footer {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: rgba(15, 23, 42, 0.6);
+}
+
+.form-footer .link {
+  border: none;
+  background: none;
+  color: #f97316;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 860px) {
+  .panel {
+    padding: 24px;
+  }
+
+  .hero-card {
+    order: 3;
+  }
+}
